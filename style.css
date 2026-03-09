@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: lightgray;
+}
+
+.container {
+  width: 20px;
+  height: 20px;
+  background: beige;
+  border-radius: 8px;
+}
+
+h1 {
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+p {
+  color: black;
+}
+
+/* .profile {
+  width: 120px;
+  border-radius: 50%;
+} */
+
+a {
+  color: blueviolet;
+  text-decoration: none;
+}
+
+.portfolio {
+  width: 200px;
+  height: 300px;
+  border-radius: 20%;
+}
+.card {
+  background: lightslategray;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.social {
+  list-style: none;
+  padding: 0;
+}
+
+.social li {
+  display: inline;
+  margin: 10px;
+  font-size: 15px;
+  color: blueviolet;
+}
+
+.social li:hover {
+  color: #000;
+}
+
+.btn {
+  background: #6c63ff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: beige;
+}
